@@ -431,7 +431,9 @@ class CliTests(Fixture):
         self.assertGreater(show["with_evidence"], 0)
         carbon = next(m for m in show["models"] if m["model"] == "gemini-4-carbon")
         self.assertEqual(carbon["serving_status"], "available")
-        self.assertEqual(carbon["price"], {"in": 2.0, "out": 10.0})
+        self.assertEqual(carbon["price"], {"in": 4.0, "out": 20.0})
+        argon = next(m for m in show["models"] if m["model"] == "gemini-4-argon")
+        self.assertEqual(argon["price"], {"in": 4.0, "out": 20.0})
         self.assertEqual(Provider.requests, [])
 
     def test_catalog_refresh_without_a_key_names_the_file_and_stays_offline(self):

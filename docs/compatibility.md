@@ -10,6 +10,25 @@ below with the numbers observed after running the
 
 ## Verified snapshot
 
+**0.39.0, checked on 2026-12-05** on macOS with Codex CLI `0.173.0`,
+Claude Code `2.1.334` and Python `3.15.2`. Installation checks used a
+disposable fixture. The two native pings ran in an empty temporary
+directory with the existing authenticated CLIs.
+
+- **Doctor with live pings** returned 53 OK, 1 WARN and 0 FAIL. The fixture
+  deliberately sets `multi_agent = false`; the bridge pings still work.
+- **Codex** returned `PONG` in 5.386 seconds through `luna-clerk`, with
+  `gpt-6-luna` and `max` pinned. **Claude** returned `PONG` in 1.693
+  seconds at `sonnet`/`low` and reported `claude-sonnet-5-5`. Each CLI
+  ran once. The probes check endpoint reachability.
+- **Catalog** matches the controller's Artificial Analysis v5.0.2 snapshot.
+  The router floors are 44.8 and 56.8. Standard API rates for Argon and
+  Carbon are $4 input and $20 output per million tokens from December 1.
+- **Offline gate** passed all 14 suites, version consistency and the
+  configured Ruff and ShellCheck checks.
+
+### Previous snapshot — 0.38.0
+
 **0.38.0, checked on 2026-11-16** on macOS with Claude Code `2.1.325`,
 Codex CLI `0.169.0`, Qwen Code `0.27.1`, agy `1.5.9`, Python `3.15.2`
 and gh `2.104.0`. Claude, Codex, bin, data and configuration were installed

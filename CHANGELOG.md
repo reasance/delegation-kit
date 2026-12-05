@@ -4,7 +4,7 @@ All notable changes to delegation-kit are documented here.
 
 ## [Unreleased]
 
-## [0.39.0] — 2026-11-25
+## [0.39.0] — 2026-12-05
 
 ### Added
 
@@ -14,6 +14,7 @@ All notable changes to delegation-kit are documented here.
 
 - Refresh shipped and local catalog evidence to Artificial Analysis Intelligence Index v5.0.2. Router floors are 44.8 for mid and 56.8 for frontier.
 - Use the measured max result for GLM-5.3-Flash profiles at that effort.
+- Use the standard Gemini 4 Argon and Carbon token rates after the introductory period.
 
 ## [0.38.0] — 2026-11-16
 

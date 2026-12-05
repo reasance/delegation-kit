@@ -26,6 +26,9 @@ concurrency:
 jobs:
   publish:
     name: publish to npm
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -61,7 +64,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           registry-url: 'https://registry.npmjs.org'
 
       - name: Wrapper tests
@@ -74,7 +77,5 @@ jobs:
             echo "delegation-kit@$VERSION is already published"; exit 1
           fi
 
-      - name: Publish
+      - name: Publish with npm Trusted Publishing
         run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

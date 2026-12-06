@@ -4,7 +4,7 @@ All notable changes to delegation-kit are documented here.
 
 ## [Unreleased]
 
-## [0.39.0] — 2026-12-05
+## [0.39.0] — 2026-12-06
 
 ### Added
 

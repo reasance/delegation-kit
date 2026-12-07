@@ -502,6 +502,42 @@
       "parameters": {
         "effort": "xhigh"
       }
+    },
+    "glm54-max": {
+      "adapter": "claude-zai",
+      "model": "glm-5.4",
+      "family": "zai",
+      "roles": [
+        "builder"
+      ],
+      "parameters": {
+        "effort": "max"
+      }
+    },
+    "minimax-m4": {
+      "adapter": "openai-compatible",
+      "model": "MiniMax-M4",
+      "family": "minimax",
+      "roles": [
+        "builder"
+      ],
+      "base_url": "https://api.minimax.io/v1",
+      "credential_env": "MINIMAX_API_KEY",
+      "context": 1000000,
+      "parameters": {
+        "effort": "max"
+      }
+    },
+    "qwen4-35b-a3b": {
+      "adapter": "openai-compatible",
+      "model": "qwen4-35b-a3b",
+      "family": "alibaba",
+      "roles": [
+        "builder"
+      ],
+      "base_url": "https://ap-southeast-1.maas.qwencloudapi.com/compatible-mode/v1",
+      "credential_env": "DASHSCOPE_API_KEY",
+      "context": 1000000
     }
   }
 }

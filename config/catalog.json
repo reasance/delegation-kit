@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026-11-25",
+  "catalog_version": "2026-12-07",
   "tiering": {
     "rule": "index-bands-v1",
     "frontier_within": 8,
@@ -7,7 +7,7 @@
     "index_version": "5.0.2",
     "top_index": 64.8,
     "source": "artificialanalysis",
-    "date": "2026-11-25",
+    "date": "2026-12-07",
     "attribution": "https://artificialanalysis.ai/"
   },
   "models": {
@@ -490,6 +490,37 @@
       },
       "price_source": "zai-pricing 2026-10-25"
     },
+    "glm-5.4": {
+      "provider": "zai",
+      "aa_slug": "glm-5-4",
+      "tier": "small",
+      "code": true,
+      "price": {
+        "in": 1.4,
+        "out": 4.4
+      },
+      "context": 1000000,
+      "json_mode": true,
+      "evidence": {
+        "source": "artificialanalysis",
+        "name": "GLM-5.4",
+        "aa_id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+        "match": "slug",
+        "index": 42,
+        "variant": "max",
+        "variants": {
+          "max": 42
+        },
+        "coding_index": null,
+        "math_index": null,
+        "date": "2026-12-07",
+        "via": "api",
+        "index_version": "5.0.2",
+        "availability": "measured",
+        "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      },
+      "price_source": "zai-pricing 2026-12-07"
+    },
     "gpt-6-astra": {
       "provider": "openai",
       "aa_slug": "gpt-6-astra",
@@ -797,6 +828,37 @@
       },
       "price_source": "minimax-pricing 2026-10-25"
     },
+    "minimax-m4": {
+      "provider": "minimax",
+      "aa_slug": "minimax-m4",
+      "tier": "mid",
+      "code": true,
+      "price": {
+        "in": 0.8,
+        "out": 3.1
+      },
+      "context": 1000000,
+      "json_mode": true,
+      "evidence": {
+        "source": "artificialanalysis",
+        "name": "MiniMax-M4",
+        "aa_id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+        "match": "slug",
+        "index": 47,
+        "variant": "default",
+        "variants": {
+          "default": 47
+        },
+        "coding_index": null,
+        "math_index": null,
+        "date": "2026-12-07",
+        "via": "api",
+        "index_version": "5.0.2",
+        "availability": "measured",
+        "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      },
+      "price_source": "minimax-paygo 2026-12-07"
+    },
     "mistral-large-4": {
       "provider": "mistral",
       "aa_slug": "mistral-large-4",
@@ -1066,6 +1128,37 @@
         "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
       },
       "price_source": "alibaba-pricing 2026-10-25"
+    },
+    "qwen4-35b-a3b": {
+      "provider": "alibaba",
+      "aa_slug": "qwen4-35b-a3b",
+      "tier": "small",
+      "code": true,
+      "price": {
+        "in": 0.06,
+        "out": 0.36
+      },
+      "context": 1000000,
+      "json_mode": true,
+      "evidence": {
+        "source": "artificialanalysis",
+        "name": "Qwen4 35B A3B",
+        "aa_id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+        "match": "slug",
+        "index": 25,
+        "variant": "xhigh",
+        "variants": {
+          "xhigh": 25
+        },
+        "coding_index": null,
+        "math_index": null,
+        "date": "2026-12-07",
+        "via": "api",
+        "index_version": "5.0.2",
+        "availability": "measured",
+        "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      },
+      "price_source": "qwen4-35b-model 2026-12-07"
     },
     "qwen4-max": {
       "provider": "alibaba",

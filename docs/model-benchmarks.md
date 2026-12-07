@@ -1,6 +1,6 @@
 # Model reference: Artificial Analysis Intelligence Index v5.0.2
 
-Generated from controller-models; snapshot 2026-11-25. Each score belongs to its measured effort and benchmark revision.
+Generated from controller-models; snapshot 2026-12-07. Each score belongs to its measured effort and benchmark revision.
 
 | Model | Measured effort | Index v5.0.2 | AA USD/task | Serving evidence |
 |---|---|---:|---:|---|
@@ -26,6 +26,9 @@ Generated from controller-models; snapshot 2026-11-25. Each score belongs to its
 | Gemini 3.8 Flash | medium | 30.1 | $6.26 | registered transports |
 | Gemini 3.8 Flash | low | 22.5 | unknown | registered transports |
 | Qwen4 Max | default | 42.8 | $3.27 | Token Plan API ping and direct-adapter discovery verified |
+| GLM-5.4 | max | 42 | $5.08 | registered transports |
+| MiniMax-M4 | default | 47 | $1.74 | registered transports |
+| Qwen4 35B A3B | xhigh | 25 | $0.55 | registered transports |
 
 ## Integration decision
 

@@ -151,11 +151,11 @@ the error codes and the evaluation harness.
   which pool models this machine cannot reach; `--ping` runs a live
   round-trip.
 
-## Current release: 0.39.0
+## Current release: 0.40.0
 
-Pick Gemini 4 Neon explicitly for a builder at high or a judge at xhigh
-through Antigravity. The router uses Artificial Analysis Intelligence Index
-v5.0.2 with floors of 44.8 for mid and 56.8 for frontier.
+Select GLM-5.4, MiniMax-M4 or Qwen4 35B A3B with the new optional builder
+presets. The catalog records each Artificial Analysis v5.0.2 measurement at
+its evaluated setting and includes official API rates.
 
 See [the changelog](CHANGELOG.md) and [compatibility checks](docs/compatibility.md).
 

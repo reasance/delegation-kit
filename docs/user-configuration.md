@@ -241,6 +241,21 @@ Artificial Analysis Intelligence Index through a published band rule:
 `delegation-router catalog show` prints each tier's source, and `catalog
 refresh` writes a local catalog ([the router page](router.md)).
 
+## December model presets
+
+Copy the preset you want to your personal profile configuration and select
+it explicitly for the builder lane.
+
+| Preset | Transport and credential | Requested effort |
+|---|---|---|
+| `glm54-max` | Claude Code with Z.ai Coding Plan and `ZAI_API_KEY` | `max` |
+| `minimax-m4` | MiniMax metered API and `MINIMAX_API_KEY` | `max` |
+| `qwen4-35b-a3b` | QwenCloud Singapore metered API and `DASHSCOPE_API_KEY` | Provider default |
+
+AA measured MiniMax-M4 as an unnamed setting and Qwen4 35B A3B at
+`xhigh`. See [model benchmarks](model-benchmarks.md) for the exact labels
+and costs.
+
 ## Upgrading
 
 - The installer never rewrites your file. New fields are optional, and a

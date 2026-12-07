@@ -10,6 +10,24 @@ below with the numbers observed after running the
 
 ## Verified snapshot
 
+**0.40.0, checked on 2026-12-07** on macOS with Codex CLI `0.174.0`
+and Claude Code `2.1.337`. The kit was installed into a temporary fixture.
+
+- **Static doctor** returned 48 OK, 2 WARN and 0 FAIL. The fixture
+  deliberately sets `multi_agent = false` and starts without native credentials.
+- **Codex** returned `PONG` in 4 seconds on the pinned `luna-clerk`
+  profile. The CLI reported `gpt-6-luna` and the profile requests `max`.
+- **Claude** returned `PONG` in 756 ms at `sonnet`/low and reported
+  `claude-sonnet-5-5`. The first invocation stopped at sign-in in the
+  isolated config. The owner authorized one Claude-only invocation with
+  the native login, from an empty directory with tools, hooks and MCP disabled.
+- **Catalog** matches the controller's AA v5.0.2 snapshot. A separate
+  native refresh confirmed the three new variant scores using the live API.
+  The shipped catalog retains the controller's precision for existing rows
+  and sources token prices from the providers.
+
+### Previous snapshot — 0.39.0
+
 **0.39.0, checked on 2026-12-05** on macOS with Codex CLI `0.173.0`,
 Claude Code `2.1.334` and Python `3.15.2`. Installation checks used a
 disposable fixture. The two native pings ran in an empty temporary

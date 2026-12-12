@@ -151,11 +151,11 @@ the error codes and the evaluation harness.
   which pool models this machine cannot reach; `--ping` runs a live
   round-trip.
 
-## Current release: 0.40.0
+## Current release: 0.41.0
 
-Select GLM-5.4, MiniMax-M4 or Qwen4 35B A3B with the new optional builder
-presets. The catalog records each Artificial Analysis v5.0.2 measurement at
-its evaluated setting and includes official API rates.
+Select GPT-6.3 Astra at high effort with the shipped `astra-reviewer`
+and `astra-judge` Codex profiles. The catalog includes fixed-effort
+Artificial Analysis v5.0.2 scores and official API rates.
 
 See [the changelog](CHANGELOG.md) and [compatibility checks](docs/compatibility.md).
 

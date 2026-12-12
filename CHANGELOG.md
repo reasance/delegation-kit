@@ -4,6 +4,11 @@ All notable changes to delegation-kit are documented here.
 
 ## [Unreleased]
 
+## [0.41.0] — 2026-12-12
+
+- Use GPT-6.3 Astra at high effort for the shipped Codex reviewer and judge profiles.
+- Add GPT-6.3 Astra's fixed-effort measurements and standard API rates to the catalog.
+
 ## [0.40.0] — 2026-12-07
 
 - Add explicit builder presets for GLM-5.4, MiniMax-M4 and Qwen4 35B A3B with AA v5.0.2 catalog evidence.

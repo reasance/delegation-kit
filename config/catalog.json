@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026-12-07",
+  "catalog_version": "2026-12-12",
   "tiering": {
     "rule": "index-bands-v1",
     "frontier_within": 8,
@@ -7,7 +7,7 @@
     "index_version": "5.0.2",
     "top_index": 64.8,
     "source": "artificialanalysis",
-    "date": "2026-12-07",
+    "date": "2026-12-12",
     "attribution": "https://artificialanalysis.ai/"
   },
   "models": {
@@ -732,6 +732,41 @@
         "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
       },
       "price_source": "openai-pricing 2026-11-18"
+    },
+    "gpt-6.3-astra": {
+      "provider": "openai",
+      "aa_slug": "gpt-6-3-astra",
+      "tier": "frontier",
+      "code": true,
+      "price": {
+        "in": 8.0,
+        "out": 40.0
+      },
+      "context": 1050000,
+      "json_mode": true,
+      "evidence": {
+        "source": "artificialanalysis",
+        "name": "GPT-6.3 Astra",
+        "aa_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+        "match": "slug",
+        "index": 64,
+        "variant": "max",
+        "variants": {
+          "max": 64,
+          "xhigh": 62,
+          "high": 61,
+          "medium": 57,
+          "low": 43
+        },
+        "coding_index": null,
+        "math_index": null,
+        "date": "2026-12-12",
+        "via": "api",
+        "index_version": "5.0.2",
+        "availability": "measured",
+        "version_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      },
+      "price_source": "openai-pricing 2026-12-12"
     },
     "grok-4.7": {
       "provider": "xai",

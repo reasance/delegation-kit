@@ -10,6 +10,20 @@ below with the numbers observed after running the
 
 ## Verified snapshot
 
+**0.41.0, checked on 2026-12-12** on macOS with Codex CLI `0.177.3`
+and Claude Code `2.1.346`. The kit was installed into a temporary fixture.
+
+- **Doctor** reported 51 OK, one warning and zero failures. The fixture
+  sets `multi_agent = false` for the two native pings.
+- **Codex** returned `PONG` in 12 seconds through the pinned
+  `luna-clerk` profile at `max`. The CLI reported `gpt-6-luna`.
+- **Claude** returned `PONG` in 1.600 seconds at `sonnet`/low and
+  reported `claude-sonnet-5-5`.
+- The shipped Codex reviewer and judge profiles request GPT-6.3 Astra
+  at high. The controller catalog supplies the benchmark and API rates.
+
+### Previous snapshot — 0.40.0
+
 **0.40.0, checked on 2026-12-07** on macOS with Codex CLI `0.174.0`
 and Claude Code `2.1.337`. The kit was installed into a temporary fixture.
 

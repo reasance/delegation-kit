@@ -301,28 +301,28 @@ else
 fi
 if [ -f "$CODEX_HOME/agents/astra-reviewer.toml" ] \
     && [ -f "$CODEX_HOME/astra-reviewer.config.toml" ] \
-    && grep -Fxq 'model = "gpt-6-astra"' "$CODEX_HOME/agents/astra-reviewer.toml" \
-    && grep -Fxq 'model = "gpt-6-astra"' "$CODEX_HOME/astra-reviewer.config.toml" \
+    && grep -Fxq 'model = "gpt-6.3-astra"' "$CODEX_HOME/agents/astra-reviewer.toml" \
+    && grep -Fxq 'model = "gpt-6.3-astra"' "$CODEX_HOME/astra-reviewer.config.toml" \
     && grep -Fxq 'model_reasoning_effort = "high"' "$CODEX_HOME/agents/astra-reviewer.toml" \
     && grep -Fxq 'model_reasoning_effort = "high"' "$CODEX_HOME/astra-reviewer.config.toml" \
     && grep -Fxq 'sandbox_mode = "read-only"' "$CODEX_HOME/agents/astra-reviewer.toml" \
     && grep -Fxq 'sandbox_mode = "read-only"' "$CODEX_HOME/astra-reviewer.config.toml" \
     && grep -Fq 'configured review policy' "$CODEX_HOME/agents/astra-reviewer.toml"; then
-  ok "astra-reviewer pinned to gpt-6-astra/high, read-only, and configured review policy"
+  ok "astra-reviewer pinned to gpt-6.3-astra/high, read-only, and configured review policy"
 else
-  bad "astra-reviewer missing, stale, or not gpt-6-astra/high, read-only, under the configured review policy — re-run ./install.sh"
+  bad "astra-reviewer missing, stale, or not gpt-6.3-astra/high, read-only, under the configured review policy — re-run ./install.sh"
 fi
 if [ -f "$CODEX_HOME/agents/astra-judge.toml" ] \
     && [ -f "$CODEX_HOME/astra-judge.config.toml" ] \
-    && grep -Fxq 'model = "gpt-6-astra"' "$CODEX_HOME/agents/astra-judge.toml" \
-    && grep -Fxq 'model = "gpt-6-astra"' "$CODEX_HOME/astra-judge.config.toml" \
+    && grep -Fxq 'model = "gpt-6.3-astra"' "$CODEX_HOME/agents/astra-judge.toml" \
+    && grep -Fxq 'model = "gpt-6.3-astra"' "$CODEX_HOME/astra-judge.config.toml" \
     && grep -Fxq 'model_reasoning_effort = "high"' "$CODEX_HOME/agents/astra-judge.toml" \
     && grep -Fxq 'model_reasoning_effort = "high"' "$CODEX_HOME/astra-judge.config.toml" \
     && grep -Fxq 'sandbox_mode = "read-only"' "$CODEX_HOME/agents/astra-judge.toml" \
     && grep -Fxq 'sandbox_mode = "read-only"' "$CODEX_HOME/astra-judge.config.toml"; then
-  ok "astra-judge pinned to gpt-6-astra/high and read-only"
+  ok "astra-judge pinned to gpt-6.3-astra/high and read-only"
 else
-  bad "astra-judge missing, stale, or not gpt-6-astra/high and read-only — re-run ./install.sh"
+  bad "astra-judge missing, stale, or not gpt-6.3-astra/high and read-only — re-run ./install.sh"
 fi
 # The registered block must be the current user-direction guard: an older
 # orchestration policy left in AGENTS.md is exactly what this check refuses.

@@ -241,8 +241,8 @@ ok
 [ "$(cat "$TMP/codex/terra-reviewer.config.toml")" = edited ] \
   || fail 'install removed an edited terra-reviewer profile'
 [ -f "$TMP/codex/agents/astra-reviewer.toml" ] && [ -f "$TMP/codex/astra-reviewer.config.toml" ] \
-  && grep -Fxq 'model = "gpt-6-astra"' "$TMP/codex/agents/astra-reviewer.toml" \
-  && grep -Fxq 'model = "gpt-6-astra"' "$TMP/codex/astra-reviewer.config.toml" \
+  && grep -Fxq 'model = "gpt-6.3-astra"' "$TMP/codex/agents/astra-reviewer.toml" \
+  && grep -Fxq 'model = "gpt-6.3-astra"' "$TMP/codex/astra-reviewer.config.toml" \
   && grep -Fxq 'model_reasoning_effort = "high"' "$TMP/codex/agents/astra-reviewer.toml" \
   && grep -Fxq 'model_reasoning_effort = "high"' "$TMP/codex/astra-reviewer.config.toml" \
   && grep -Fxq 'sandbox_mode = "read-only"' "$TMP/codex/agents/astra-reviewer.toml" \
@@ -250,8 +250,8 @@ ok
   && grep -Fq 'configured review policy' "$TMP/codex/agents/astra-reviewer.toml" \
   || fail 'install did not include the Astra high read-only cross-family reviewer profiles'
 [ -f "$TMP/codex/agents/astra-judge.toml" ] && [ -f "$TMP/codex/astra-judge.config.toml" ] \
-  && grep -Fxq 'model = "gpt-6-astra"' "$TMP/codex/agents/astra-judge.toml" \
-  && grep -Fxq 'model = "gpt-6-astra"' "$TMP/codex/astra-judge.config.toml" \
+  && grep -Fxq 'model = "gpt-6.3-astra"' "$TMP/codex/agents/astra-judge.toml" \
+  && grep -Fxq 'model = "gpt-6.3-astra"' "$TMP/codex/astra-judge.config.toml" \
   && grep -Fxq 'model_reasoning_effort = "high"' "$TMP/codex/agents/astra-judge.toml" \
   && grep -Fxq 'model_reasoning_effort = "high"' "$TMP/codex/astra-judge.config.toml" \
   && grep -Fxq 'sandbox_mode = "read-only"' "$TMP/codex/agents/astra-judge.toml" \
